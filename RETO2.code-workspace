@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../clase 1/RETO2"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "clase 2"
+	}
+}
